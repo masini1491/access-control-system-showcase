@@ -6,8 +6,8 @@
 |---|---|
 | Private source repository | `masini1491/access-control-system` |
 | Source branch | `main` |
-| Private source baseline | `63bf2a3867a057d1efd81e113d1a7cfc9ecdb7de` |
-| Last synchronized | `2026-10-19` |
+| Private source baseline | `e8876d18f8e492aa026efda42fb990def921dea2` |
+| Last synchronized | `2026-12-03` |
 
 `Private source baseline` 表示本 showcase 目前公開內容與 aggregate 資訊所依據的 private repository snapshot。
 
